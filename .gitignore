@@ -5,3 +5,4 @@ __pycache__/
 evidence/precheck_result_*.json
 evidence/solution_text.txt
 *.log
+evidence/submit_*.py
