@@ -1,0 +1,32 @@
+{
+  "phase": "after",
+  "reps": 5,
+  "results": [
+    {
+      "key": "q_leads_by_org_status",
+      "optimization": "composite index ix_leads_org_status_created (org_id, status, created_at DESC, id DESC)",
+      "median_ms": 1.186
+    },
+    {
+      "key": "q_contact_last_touch",
+      "optimization": "composite index ix_interactions_contact_occurred (contact_id, occurred_at); N+1 subquery becomes an index-only lookup",
+      "median_ms": 18.898
+    },
+    {
+      "key": "q_audit_by_target",
+      "optimization": "composite index ix_audit_target_created (target_type, target_id, created_at)",
+      "median_ms": 0.662
+    },
+    {
+      "key": "q_leads_deep_offset",
+      "optimization": "offset->cursor pagination on ix_leads_org_status_created (keyset: (created_at, id) < anchor)",
+      "median_ms": 0.822
+    },
+    {
+      "key": "q_pipeline_touches",
+      "optimization": "query rewrite: correlated COUNT subquery -> JOIN + GROUP BY (join-condition rewrite / predicate pushdown into the join)",
+      "median_ms": 241.288
+    }
+  ],
+  "cursor_same_rows_as_offset_page": true
+}

@@ -1,0 +1,366 @@
+{
+  "rounds": 3,
+  "queries": 20,
+  "runs": [
+    {
+      "round": 1,
+      "key": "q_leads_by_org_status",
+      "rows": 50,
+      "duration_ms": 409.08
+    },
+    {
+      "round": 1,
+      "key": "q_contact_last_touch",
+      "rows": 100,
+      "duration_ms": 8381.28
+    },
+    {
+      "round": 1,
+      "key": "q_audit_by_target",
+      "rows": 0,
+      "duration_ms": 558.08
+    },
+    {
+      "round": 1,
+      "key": "q_leads_deep_offset",
+      "rows": 50,
+      "duration_ms": 226.32
+    },
+    {
+      "round": 1,
+      "key": "q_pipeline_touches",
+      "rows": 200,
+      "duration_ms": 21130.27
+    },
+    {
+      "round": 1,
+      "key": "q_audit_region_sort",
+      "rows": 263515,
+      "duration_ms": 3572.82
+    },
+    {
+      "round": 1,
+      "key": "q_contacts_by_org_page",
+      "rows": 20,
+      "duration_ms": 94.41
+    },
+    {
+      "round": 1,
+      "key": "q_contact_by_email",
+      "rows": 1,
+      "duration_ms": 20.54
+    },
+    {
+      "round": 1,
+      "key": "q_leads_by_owner",
+      "rows": 20,
+      "duration_ms": 1843.75
+    },
+    {
+      "round": 1,
+      "key": "q_interactions_recent",
+      "rows": 50,
+      "duration_ms": 1463.44
+    },
+    {
+      "round": 1,
+      "key": "q_leads_count_by_stage",
+      "rows": 4,
+      "duration_ms": 1684.97
+    },
+    {
+      "round": 1,
+      "key": "q_contacts_tier_summary",
+      "rows": 3,
+      "duration_ms": 31.67
+    },
+    {
+      "round": 1,
+      "key": "q_audit_recent",
+      "rows": 30,
+      "duration_ms": 1810.11
+    },
+    {
+      "round": 1,
+      "key": "q_leads_pipeline_sum",
+      "rows": 1,
+      "duration_ms": 390.47
+    },
+    {
+      "round": 1,
+      "key": "q_interactions_channel_counts",
+      "rows": 5,
+      "duration_ms": 402.13
+    },
+    {
+      "round": 1,
+      "key": "q_contact_name_search",
+      "rows": 20,
+      "duration_ms": 607.04
+    },
+    {
+      "round": 1,
+      "key": "q_leads_by_source",
+      "rows": 20,
+      "duration_ms": 1719.46
+    },
+    {
+      "round": 1,
+      "key": "q_audit_by_action",
+      "rows": 50,
+      "duration_ms": 1624.81
+    },
+    {
+      "round": 1,
+      "key": "q_leads_won_by_owner",
+      "rows": 20,
+      "duration_ms": 391.05
+    },
+    {
+      "round": 1,
+      "key": "q_contacts_recently_updated",
+      "rows": 30,
+      "duration_ms": 3.52
+    },
+    {
+      "round": 2,
+      "key": "q_leads_by_org_status",
+      "rows": 50,
+      "duration_ms": 289.75
+    },
+    {
+      "round": 2,
+      "key": "q_contact_last_touch",
+      "rows": 100,
+      "duration_ms": 8371.95
+    },
+    {
+      "round": 2,
+      "key": "q_audit_by_target",
+      "rows": 0,
+      "duration_ms": 325.23
+    },
+    {
+      "round": 2,
+      "key": "q_leads_deep_offset",
+      "rows": 50,
+      "duration_ms": 285.68
+    },
+    {
+      "round": 2,
+      "key": "q_pipeline_touches",
+      "rows": 200,
+      "duration_ms": 28472.34
+    },
+    {
+      "round": 2,
+      "key": "q_audit_region_sort",
+      "rows": 263515,
+      "duration_ms": 7191.99
+    },
+    {
+      "round": 2,
+      "key": "q_contacts_by_org_page",
+      "rows": 20,
+      "duration_ms": 106.66
+    },
+    {
+      "round": 2,
+      "key": "q_contact_by_email",
+      "rows": 1,
+      "duration_ms": 12.86
+    },
+    {
+      "round": 2,
+      "key": "q_leads_by_owner",
+      "rows": 20,
+      "duration_ms": 442.6
+    },
+    {
+      "round": 2,
+      "key": "q_interactions_recent",
+      "rows": 50,
+      "duration_ms": 312.22
+    },
+    {
+      "round": 2,
+      "key": "q_leads_count_by_stage",
+      "rows": 4,
+      "duration_ms": 353.62
+    },
+    {
+      "round": 2,
+      "key": "q_contacts_tier_summary",
+      "rows": 3,
+      "duration_ms": 22.07
+    },
+    {
+      "round": 2,
+      "key": "q_audit_recent",
+      "rows": 30,
+      "duration_ms": 515.9
+    },
+    {
+      "round": 2,
+      "key": "q_leads_pipeline_sum",
+      "rows": 1,
+      "duration_ms": 348.67
+    },
+    {
+      "round": 2,
+      "key": "q_interactions_channel_counts",
+      "rows": 5,
+      "duration_ms": 319.54
+    },
+    {
+      "round": 2,
+      "key": "q_contact_name_search",
+      "rows": 20,
+      "duration_ms": 2.11
+    },
+    {
+      "round": 2,
+      "key": "q_leads_by_source",
+      "rows": 20,
+      "duration_ms": 365.1
+    },
+    {
+      "round": 2,
+      "key": "q_audit_by_action",
+      "rows": 50,
+      "duration_ms": 406.43
+    },
+    {
+      "round": 2,
+      "key": "q_leads_won_by_owner",
+      "rows": 20,
+      "duration_ms": 284.68
+    },
+    {
+      "round": 2,
+      "key": "q_contacts_recently_updated",
+      "rows": 30,
+      "duration_ms": 4.45
+    },
+    {
+      "round": 3,
+      "key": "q_leads_by_org_status",
+      "rows": 50,
+      "duration_ms": 419.56
+    },
+    {
+      "round": 3,
+      "key": "q_contact_last_touch",
+      "rows": 100,
+      "duration_ms": 12904.98
+    },
+    {
+      "round": 3,
+      "key": "q_audit_by_target",
+      "rows": 0,
+      "duration_ms": 355.67
+    },
+    {
+      "round": 3,
+      "key": "q_leads_deep_offset",
+      "rows": 50,
+      "duration_ms": 183.89
+    },
+    {
+      "round": 3,
+      "key": "q_pipeline_touches",
+      "rows": 200,
+      "duration_ms": 22583.17
+    },
+    {
+      "round": 3,
+      "key": "q_audit_region_sort",
+      "rows": 263515,
+      "duration_ms": 3273.9
+    },
+    {
+      "round": 3,
+      "key": "q_contacts_by_org_page",
+      "rows": 20,
+      "duration_ms": 83.65
+    },
+    {
+      "round": 3,
+      "key": "q_contact_by_email",
+      "rows": 1,
+      "duration_ms": 11.5
+    },
+    {
+      "round": 3,
+      "key": "q_leads_by_owner",
+      "rows": 20,
+      "duration_ms": 408.38
+    },
+    {
+      "round": 3,
+      "key": "q_interactions_recent",
+      "rows": 50,
+      "duration_ms": 403.04
+    },
+    {
+      "round": 3,
+      "key": "q_leads_count_by_stage",
+      "rows": 4,
+      "duration_ms": 304.98
+    },
+    {
+      "round": 3,
+      "key": "q_contacts_tier_summary",
+      "rows": 3,
+      "duration_ms": 23.97
+    },
+    {
+      "round": 3,
+      "key": "q_audit_recent",
+      "rows": 30,
+      "duration_ms": 463.52
+    },
+    {
+      "round": 3,
+      "key": "q_leads_pipeline_sum",
+      "rows": 1,
+      "duration_ms": 300.27
+    },
+    {
+      "round": 3,
+      "key": "q_interactions_channel_counts",
+      "rows": 5,
+      "duration_ms": 525.33
+    },
+    {
+      "round": 3,
+      "key": "q_contact_name_search",
+      "rows": 20,
+      "duration_ms": 1.02
+    },
+    {
+      "round": 3,
+      "key": "q_leads_by_source",
+      "rows": 20,
+      "duration_ms": 440.87
+    },
+    {
+      "round": 3,
+      "key": "q_audit_by_action",
+      "rows": 50,
+      "duration_ms": 545.46
+    },
+    {
+      "round": 3,
+      "key": "q_leads_won_by_owner",
+      "rows": 20,
+      "duration_ms": 416.24
+    },
+    {
+      "round": 3,
+      "key": "q_contacts_recently_updated",
+      "rows": 30,
+      "duration_ms": 4.56
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "reps": 5,
+  "cursor_same_rows_as_offset_page": true,
+  "results": [
+    {
+      "key": "q_leads_by_org_status",
+      "optimization": "composite index ix_leads_org_status_created (org_id, status, created_at DESC, id DESC)",
+      "before_ms_median": 438.814,
+      "after_ms_median": 1.186,
+      "improvement_pct": 99.7
+    },
+    {
+      "key": "q_contact_last_touch",
+      "optimization": "composite index ix_interactions_contact_occurred (contact_id, occurred_at); N+1 subquery becomes an index-only lookup",
+      "before_ms_median": 9652.786,
+      "after_ms_median": 18.898,
+      "improvement_pct": 99.8
+    },
+    {
+      "key": "q_audit_by_target",
+      "optimization": "composite index ix_audit_target_created (target_type, target_id, created_at)",
+      "before_ms_median": 467.772,
+      "after_ms_median": 0.662,
+      "improvement_pct": 99.9
+    },
+    {
+      "key": "q_leads_deep_offset",
+      "optimization": "offset->cursor pagination on ix_leads_org_status_created (keyset: (created_at, id) < anchor)",
+      "before_ms_median": 247.581,
+      "after_ms_median": 0.822,
+      "improvement_pct": 99.7
+    },
+    {
+      "key": "q_pipeline_touches",
+      "optimization": "query rewrite: correlated COUNT subquery -> JOIN + GROUP BY (join-condition rewrite / predicate pushdown into the join)",
+      "before_ms_median": 14162.336,
+      "after_ms_median": 241.288,
+      "improvement_pct": 98.3
+    }
+  ]
+}
